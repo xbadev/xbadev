@@ -16,5 +16,5 @@ Information Systems student at Stony Brook University focused on cybersecurity �
 
 ## Currently
 
-- Studying for CompTIA Security+ (April 2026) — Passed! <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="6cb4dcc6-4c0c-4ebe-a9b7-ae8954784ea2" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+- Studying for CompTIA Security+ (April 2026) — Passed! [Check it out](https://www.credly.com/badges/6cb4dcc6-4c0c-4ebe-a9b7-ae8954784ea2/public_url)
 - Cisco CCNA next
