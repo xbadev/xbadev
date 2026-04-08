@@ -4,6 +4,8 @@ Information Systems student at Stony Brook University focused on cybersecurity �
 
 ## Projects
 
+**[Proxmox Homelab](https://github.com/xbadev/proxmox-homelab)** — Dedicated Proxmox VE hypervisor built on a repurposed laptop for hosting VMs, containers, and security lab environments with Tailscale remote access.
+
 **[Wazuh SIEM Deployment](https://github.com/xbadev/wazuh-siem)** — Deployed a full SIEM stack with Linux and Windows agents for log correlation, attack simulation, and MITRE ATT&CK-mapped alert analysis.
 
 **[Network Traffic Analysis Lab](https://github.com/xbadev/network-traffic-analysis)** — Captured and analyzed encrypted vs cleartext protocols using Wireshark in a virtualized environment.
@@ -14,5 +16,5 @@ Information Systems student at Stony Brook University focused on cybersecurity �
 
 ## Currently
 
-- Studying for CompTIA Security+ (April 2026)
+- Studying for CompTIA Security+ (April 2026) — Passed! <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="6cb4dcc6-4c0c-4ebe-a9b7-ae8954784ea2" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
 - Cisco CCNA next
