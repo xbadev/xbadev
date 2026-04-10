@@ -16,5 +16,6 @@ Information Systems student at Stony Brook University focused on cybersecurity â
 
 **[RDP Detection & Response](https://github.com/xbadev/rdp-detection-response)** â€” Windows endpoint security pipeline using PowerShell for RDP brute-force detection, firewall containment, and automated alerting.
 
+---
 
-- CompTIA Security+ Certified
+### *CompTIA Security+ Certified*
