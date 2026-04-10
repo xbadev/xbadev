@@ -8,7 +8,7 @@ Information Systems student at Stony Brook University with CompTIA Security+ and
 
 **[Malware Analysis Lab](https://github.com/xbadev/malware-analysis-lab)** — Isolated Windows 10 malware analysis lab built in Proxmox for examining real malware samples using Sysinternals tools for detection, analysis, and manual removal.
 
-**[Wazuh SIEM Deployment](https://github.com/xbadev/wazuh-siem)** — Deployed a full SIEM stack with Linux and Windows agents for log correlation, attack simulation, and MITRE ATT&CK-mapped alert analysis.
+**[Wazuh SIEM Deployment](https://github.com/xbadev/wazuh-siem)** — Wazuh SIEM lab covering deployment, SSH and RDP brute-force detection, file integrity monitoring, custom rules, and vulnerability detection across Linux and Windows systems.
 
 **[Network Traffic Analysis Lab](https://github.com/xbadev/network-traffic-analysis)** — Analyzed network traffic using Wireshark to identify cleartext credential exposure, port scans, ARP spoofing, and attack chain patterns in a virtualized lab.
 
